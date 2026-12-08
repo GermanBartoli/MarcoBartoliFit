@@ -5,7 +5,7 @@
 <p align="center"><strong>Sitio de coaching online con método de entrenamiento, asesoría, contenidos y contacto.</strong></p>
 
 <p align="center">
-  <a href="https://github.com/GermanBartoli/MarcoBartoliFit/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/MarcoBartoliFit?label=versión&amp;style=flat-square&amp;color=784328" alt="Última versión publicada" /></a>
+  <a href="https://github.com/GermanBartoli/MarcoBartoliFit/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/MarcoBartoliFit?label=versi%C3%B3n&amp;style=flat-square&amp;color=784328" alt="Última versión publicada" /></a>
   <img src="https://img.shields.io/badge/Proyecto-Coaching%20online-784328?style=flat-square" alt="Proyecto · Coaching online" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Entrenamiento-784328?style=flat-square" alt="Función · Entrenamiento" />
   <img src="https://img.shields.io/badge/Funci%C3%B3n-Asesor%C3%ADa-784328?style=flat-square" alt="Función · Asesoría" />
