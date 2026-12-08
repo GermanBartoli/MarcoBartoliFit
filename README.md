@@ -1,11 +1,25 @@
-# Marco Bartoli · Entrená con propósito
+<p align="center"><img src="assets/icono.svg" alt="Marco Bartoli · Entrená con propósito" width="104" /></p>
 
-**Sitio de coaching online con método de entrenamiento, asesoría, contenidos y contacto.**
+<h1 align="center">Marco Bartoli · Entrená con propósito</h1>
 
-[![Repositorio](https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github)](https://github.com/GermanBartoli/MarcoBartoliFit)
-[![Verificaciones](https://github.com/GermanBartoli/MarcoBartoliFit/actions/workflows/cloudflare.yml/badge.svg)](https://github.com/GermanBartoli/MarcoBartoliFit/actions/workflows/cloudflare.yml)
+<p align="center"><strong>Sitio de coaching online con método de entrenamiento, asesoría, contenidos y contacto.</strong></p>
 
-[Abrir en Cloudflare](https://marcobartolifit.pages.dev/) · [Abrir en GitHub Pages](https://germanbartoli.github.io/MarcoBartoliFit/) · [Empezar](#primeros-pasos) · [Mapa del repositorio](#mapa-del-repositorio) · [Autoría](#autoría-de-esta-documentación)
+<p align="center">
+  <a href="https://github.com/GermanBartoli/MarcoBartoliFit/releases"><img src="https://img.shields.io/github/v/release/GermanBartoli/MarcoBartoliFit?label=versión&amp;style=flat-square&amp;color=784328" alt="Última versión publicada" /></a>
+  <img src="https://img.shields.io/badge/Proyecto-Coaching%20online-784328?style=flat-square" alt="Proyecto · Coaching online" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Entrenamiento-784328?style=flat-square" alt="Función · Entrenamiento" />
+  <img src="https://img.shields.io/badge/Funci%C3%B3n-Asesor%C3%ADa-784328?style=flat-square" alt="Función · Asesoría" />
+  <a href="https://github.com/GermanBartoli/MarcoBartoliFit"><img src="https://img.shields.io/badge/GitHub-GermanBartoli-181717?logo=github" alt="Repositorio" /></a>
+  <a href="https://github.com/GermanBartoli/MarcoBartoliFit/actions/workflows/cloudflare.yml"><img src="https://github.com/GermanBartoli/MarcoBartoliFit/actions/workflows/cloudflare.yml/badge.svg" alt="Verificaciones" /></a>
+</p>
+
+<p align="center">
+  <a href="https://marcobartolifit.pages.dev/">Abrir en Cloudflare</a> ·
+  <a href="https://germanbartoli.github.io/MarcoBartoliFit/">Abrir en GitHub Pages</a> ·
+  <a href="#primeros-pasos">Empezar</a> ·
+  <a href="#mapa-del-repositorio">Mapa del repositorio</a> ·
+  <a href="#autoría-de-esta-documentación">Autoría</a>
+</p>
 
 ![Vista del proyecto: Marco Bartoli · Entrená con propósito](docs/images/vista-actual.jpg)
 
