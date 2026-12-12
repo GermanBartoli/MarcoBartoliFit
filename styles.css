@@ -25,3 +25,7 @@
   .instagram-heading { flex-direction: column; align-items: flex-start; gap: 10px; }
   .instagram-heading > a { max-width: calc(100% - max(118px, 58px + 8ch)); text-align: left; text-wrap: balance; }
 }
+
+@media (min-width: 701px) {
+  .instagram-heading > a { margin-inline-end: max(0px, 50% - 50vw + max(166px, 112px + 7ch)); }
+}
