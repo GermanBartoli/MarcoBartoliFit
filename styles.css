@@ -23,5 +23,5 @@
   .method h2, .journey h2, .about h2 { font-size: clamp(40px, 12vw, 52px); }
   .manifesto h2 { font-size: clamp(43px, 13vw, 58px); }
   .instagram-heading { flex-direction: column; align-items: flex-start; gap: 10px; }
-  .instagram-heading > a { max-width: none; text-align: left; }
+  .instagram-heading > a { max-width: calc(100% - max(118px, 58px + 8ch)); text-align: left; text-wrap: balance; }
 }
