@@ -95,7 +95,7 @@ La vista local queda en `http://127.0.0.1:4173`. El formulario usa FormSubmit ta
 
 El navegador envía el formulario directamente al endpoint AJAX de FormSubmit mediante el identificador opaco recibido en el correo de activación. FormSubmit confirmó una entrega de prueba con ese identificador el 18/10/2026. El correo real de destino no figura en el HTML, JavaScript ni en las solicitudes del navegador. `marco@gym.com` es el contacto visual solicitado, no un buzón configurado.
 
-El endpoint anterior `/api/contact` permanece disponible como ruta heredada, pero la página ya no lo usa porque FormSubmit limitó con HTTP 429 los envíos originados desde Cloudflare. El Worker conserva sus validaciones y su secreto de destinatario para esa ruta. El formulario activo usa el campo trampa y las protecciones de FormSubmit. Una respuesta exitosa del proveedor no prueba por sí sola la entrega en la bandeja de entrada.
+La ruta anterior /api/contact devuelve HTTP 410. El formulario activo usa el campo trampa y las protecciones de FormSubmit. Una respuesta exitosa del proveedor no prueba por sí sola la entrega en la bandeja de entrada.
 
 El formulario transmite los datos directamente a FormSubmit para responder la consulta. Spotify, YouTube y Google Fonts reciben las solicitudes necesarias para cargar su contenido. No hay analítica propia ni almacenamiento de consultas en una base de datos.
 
@@ -104,8 +104,7 @@ El formulario transmite los datos directamente a FormSubmit para responder la co
 - Plataforma: Cloudflare Pages, proyecto `marcobartolifit`.
 - Rama de producción: `main`.
 - Salida: `dist/`.
-- Configuración: `wrangler.jsonc` y secreto `CONTACT_RECIPIENT` para la ruta heredada.
-- D1: binding `CUPO_CONTACTO` para la ruta heredada, separado del proyecto Cupido.
+- Configuración de Pages en wrangler.jsonc.
 
 ```powershell
 pnpm run check
