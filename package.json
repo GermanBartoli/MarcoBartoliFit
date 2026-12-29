@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.js",
-    "test": "node --test",
+    "test": "bun test --isolate --no-env-file --no-install ./tests/",
+    "test:node": "node --test",
     "check": "node --check script.js && node --check _worker.js",
     "dev": "node scripts/dev.js"
   },

@@ -80,6 +80,8 @@ Las animaciones respetan `prefers-reduced-motion`. Incluye navegación por tecla
 
 ## Desarrollo local
 
+`pnpm test` usa [Bun 1.5.0](https://bun.com/docs/installation) con aislamiento por archivo. Para ejecutar las mismas pruebas con Node.js, usá `pnpm run test:node`.
+
 Se necesita Node.js 22 o posterior. No requiere dependencias de ejecución ni instalación de paquetes para construir.
 
 ```powershell
