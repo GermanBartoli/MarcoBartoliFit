@@ -5,6 +5,9 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.js",
+    "lint": "bun lint --no-script",
+    "fmt": "bun fmt --no-script --changed=HEAD \"**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}\"",
+    "fmt:check": "bun run fmt --check",
     "test": "bun test --isolate --no-env-file --no-install ./tests/",
     "test:node": "node --test",
     "check": "node --check script.js && node --check _worker.js",
