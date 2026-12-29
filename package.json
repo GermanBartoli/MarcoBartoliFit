@@ -5,6 +5,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.js",
+    "cobertura": "bun run test --coverage",
+    "verificar": "bun run --parallel lint check cobertura",
     "lint": "bun lint --no-script",
     "fmt": "bun fmt --no-script --changed=HEAD \"**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}\"",
     "fmt:check": "bun run fmt --check",

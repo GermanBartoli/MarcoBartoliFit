@@ -6,3 +6,4 @@ dist/
 *.log
 /dist/
 /dist-github/
+/coverage/

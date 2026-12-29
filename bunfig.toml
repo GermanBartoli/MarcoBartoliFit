@@ -2,3 +2,9 @@
 endOfLine = "crlf"
 printWidth = 100
 singleQuote = true
+
+[lint]
+maxWarnings = 0
+
+[test]
+coverageReporter = ["text", "lcov"]
